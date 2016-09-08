@@ -10,4 +10,5 @@ Class | Date | Chapter | Subject | Homework/Practice
 4 | **Sept 9**| - | Typing Catchup | typing.com : Beginner Wrap Up
 5 | Sept 16 | [Chapter 1](https://automatetheboringstuff.com/chapter1/) | Basic Syntax | typing.com : Easy Bottom Row Words
 6 | Sept 23 | [Chapter 2](https://automatetheboringstuff.com/chapter2/) | Flow Control | [Practice Questions: 1-10](https://automatetheboringstuff.com/chapter1/#calibre_link-2001)
-
+7 | Sept 30 |  |  |
+8 | Oct 7 |  |  |
