@@ -22,13 +22,15 @@ Linux--Ubuntu 13 LTS OS or newer
 Resources are available online and assignments will be submitted online as well. 
 In order to submit assignments students will be required to open a GitHub account.         This will be done in class on the first day. 
 3. Optional: Printed copy of the curriculum, which can be found here. 
-
-## Weekly Assignments:  
-## Reading:  
+<br>
+<br>
+## Weekly Assignments:
+### Reading:  
 Students will read a chapter each week from the online resource to prepare for class, which will take about 45 minutes to complete.  
 Practice questions:
 Students will complete weekly practice assignments that will reinforce the concept taught in class the previous week. The assignment should take approximately XX minutes a week to complete.
-
+<br>
+<br>
  
 ## Final project:  
 Students will be required to complete a final assignment of their choosing. An instructor must approve the project to ensure that the student has chosen a project that is both realistic and challenging. Students are able to work on the project throughout the semester, and the project will be due the last week of class. 
@@ -40,10 +42,11 @@ Extract document data
 Given a name return all names and phone numbers in church directory that match. 
 Automate contest entry
 Write script that will enter user in a contest via daily/weekly/hourly entry submission
-
+<br>
+<br>
 
 ## Grading: 
-Reading: 20%
+### Reading: 20%
 Students will be required to report what they have read of the course material to the teacher. Students will take a short quiz in each class session over the required reading.
 
 ### Homework: 50%
