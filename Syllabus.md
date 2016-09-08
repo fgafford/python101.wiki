@@ -13,7 +13,7 @@ This course is designed to teach basic scripting (computer automation) and progr
 
 Once students understand these core concepts, they will be applying their knowledge by building useful scripts that could be used to automate simple and repetitive computer tasks. Students will be encouraged to come up with their own ideas for tasks they would like to automate. 
 
-**Required Materials: **
+### Required Materials:
 Access to a computer in order to write code for assignments. It can use any of the following operating systems but must meet the minimum requirements listed for that operating system:
 Windows--OS: Vista, Windows 7, or Windows 10 with a minimum memory of 2GB
 Mac--OS X 10.6 (Snow Leopard) or newer with a minimum memory of 2GB
@@ -30,10 +30,10 @@ Practice questions:
 Students will complete weekly practice assignments that will reinforce the concept taught in class the previous week. The assignment should take approximately XX minutes a week to complete.
 
  
-Final project:
+## Final project:
 Students will be required to complete a final assignment of their choosing. An instructor must approve the project to ensure that the student has chosen a project that is both realistic and challenging. Students are able to work on the project throughout the semester, and the project will be due the last week of class. 
 
-Example Project ideas: 
+### Example Project ideas: 
 Notification of web-site change
 Send and email or text message when a website has a product on sale under a certain price.
 Extract document data
@@ -42,11 +42,11 @@ Automate contest entry
 Write script that will enter user in a contest via daily/weekly/hourly entry submission
 
 
-Grading: 
+## Grading: 
 Reading: 20%
 Students will be required to report what they have read of the course material to the teacher. Students will take a short quiz in each class session over the required reading.
 
-Homework: 50%
+### Homework: 50%
 Homework will be submitted online weekly. It is due at midnight the night before class (Thursday night). Last assignments will be docked 30%. 
 Homework will be assessed with the following criteria: 
 Completion
@@ -54,7 +54,7 @@ Comprehension of concept presented
 Functionality (does it accomplish the desired task)
 Convention (does it follow best practice for writing software)
 
-Final Project: 30%
+### Final Project: 30%
 The final project will be graded with the following criteria
 Accuracy of Script--able to complete designated task
 Defensive coding: Script handles errors well 
