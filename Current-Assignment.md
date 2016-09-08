@@ -3,7 +3,10 @@ All data for the class as well as class notes will be posted here. See pages lis
 <br>
  
 ## Current Assignment (Due: 9/9/16) 
-Typing.com typing practice.
+Typing.com typing practice.   
+[Login](https://www.typing.com/student/login) with...   
+**username:** bcs.*firstName*.*lastName*  
+**password:** python  
 
 **Complete Lessons:**
 - T, S, and L Keys
