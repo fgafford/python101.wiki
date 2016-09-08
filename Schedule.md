@@ -1,6 +1,9 @@
 # Class Schedule
 NOTE:   
 We are going at a pace that that facilitates learning and the schedule is subject to change. We may not be able to cover all scheduled materials given the time alloted for this class.
+<br>
+<br>
+*Readings and homework assignments should be completed by the time students arrive for class on the day they are listed*
 
 Class | Date | Chapter | Subject | Homework/Practice
 --- | --- | :---: | :---: | ---
