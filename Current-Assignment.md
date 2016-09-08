@@ -1,6 +1,5 @@
 # BCS: Computer Class
-All data for the class as well as class notes will be posted here.  
-<br>
+All data for the class as well as class notes will be posted here. See pages listed on right for schedule and more details.
 <br>
  
 ## Current Assignment (Due: 9/9/16) 
