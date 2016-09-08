@@ -8,7 +8,7 @@ We are going at a pace that that facilitates learning and the schedule is subjec
 Class | Date | Chapter | Subject | Homework/Practice
 --- | --- | :---: | :---: | ---
 1 | Aug 19 | - | Setup Computers | 
-2 | Aug 26 | - | Setup Computers | 
+2 | Aug 26 | - | Computer basics | 
 3 | Sept 2 | - | Basic Syntax | 
 4 | **Sept 9**| - | Typing Catchup | typing.com : Beginner Wrap Up
 5 | Sept 16 | [Chapter 1](https://automatetheboringstuff.com/chapter1/) | Basic Syntax | typing.com : Easy Bottom Row Words
