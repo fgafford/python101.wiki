@@ -7,7 +7,7 @@ Class | Date | Chapter | Subject | Homework/Practice
 1 | Aug 19 | - | Setup Computers | 
 2 | Aug 26 | - | Setup Computers | 
 3 | Sept 2 | - | Basic Syntax | 
-4 | Sept 9 | - | Typing Catchup | typing.com : Beginner Wrap Up
-5 | Sept 16 | [Chapter 1](https://automatetheboringstuff.com/chapter1/) | Basic Syntax 
+4 | **Sept 9**| - | Typing Catchup | typing.com : Beginner Wrap Up
+5 | Sept 16 | [Chapter 1](https://automatetheboringstuff.com/chapter1/) | Basic Syntax | typing.com : Easy Bottom Row Words
 6 | Sept 23 | [Chapter 2](https://automatetheboringstuff.com/chapter2/) | Flow Control | [Practice Questions: 1-10](https://automatetheboringstuff.com/chapter1/#calibre_link-2001)
 
