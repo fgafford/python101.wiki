@@ -9,8 +9,8 @@ Automate the Boring Stuff with Python--Practical Programming for Total Beginners
 Can be found free online at https://automatetheboringstuff.com/
 
 ## Course Description:
-This course is designed to teach basic scripting (computer automation) and programming in the Python programming language to students with no exposure to programming. The course will begin by introducing basic programming concepts like basic syntax, math operations, variables, boolean logic, functions, and data structures. Understanding theses basic concepts will help to demystify how computers accomplish tasks. Students will also be exposed to a number of programming/scripting tools such as version control and specialized programming text editors.
-
+This course is designed to teach basic scripting (computer automation) and programming in the Python programming language to students with no exposure to programming. The course will begin by introducing basic programming concepts like basic syntax, math operations, variables, boolean logic, functions, and data structures. Understanding theses basic concepts will help to demystify how computers accomplish tasks. Students will also be exposed to a number of programming/scripting tools such as version control and specialized programming text editors.  
+  
 Once students understand these core concepts, they will be applying their knowledge by building useful scripts that could be used to automate simple and repetitive computer tasks. Students will be encouraged to come up with their own ideas for tasks they would like to automate. 
 
 ### Required Materials:
@@ -23,14 +23,14 @@ Resources are available online and assignments will be submitted online as well.
 In order to submit assignments students will be required to open a GitHub account.         This will be done in class on the first day. 
 3. Optional: Printed copy of the curriculum, which can be found here. 
 
-## Weekly Assignments:
-Reading:
-Students will read a chapter each week from the online resource to prepare for class, which will take about 45 minutes to complete.
+## Weekly Assignments:  
+## Reading:  
+Students will read a chapter each week from the online resource to prepare for class, which will take about 45 minutes to complete.  
 Practice questions:
 Students will complete weekly practice assignments that will reinforce the concept taught in class the previous week. The assignment should take approximately XX minutes a week to complete.
 
  
-## Final project:
+## Final project:  
 Students will be required to complete a final assignment of their choosing. An instructor must approve the project to ensure that the student has chosen a project that is both realistic and challenging. Students are able to work on the project throughout the semester, and the project will be due the last week of class. 
 
 ### Example Project ideas: 
