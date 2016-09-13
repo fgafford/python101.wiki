@@ -1,3 +1,7 @@
+> NOTE: 
+> This syllabus may differ significantly from the actual grading and projects completed in the class. 
+> We are using this as a guideline but will likely not be able to complete all parts of this syllabus.
+
 # Intro to Computer Scripting and Automation
 Friday afternoon elective class
 
