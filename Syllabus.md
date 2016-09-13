@@ -52,14 +52,15 @@ Students will be required to report what they have read of the course material t
 ### Homework: 50%
 Homework will be submitted online weekly. It is due at midnight the night before class (Thursday night). Last assignments will be docked 30%. 
 Homework will be assessed with the following criteria: 
-Completion
-Comprehension of concept presented
-Functionality (does it accomplish the desired task)
-Convention (does it follow best practice for writing software)
+- Completion
+- Comprehension of concept presented
+- Functionality (does it accomplish the desired task)
+- Convention (does it follow best practice for writing software)
 
 ### Final Project: 30%
 The final project will be graded with the following criteria
 Accuracy of Script--able to complete designated task
-Defensive coding: Script handles errors well 
-Code is clean and succinct
-Code follows best practice (conventions) as set forth in class discussion
+Defensive coding: 
+- Script handles errors well 
+- Code is clean and succinct
+- Code follows best practice (conventions) as set forth in class discussion
