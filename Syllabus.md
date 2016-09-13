@@ -28,7 +28,7 @@ In order to submit assignments students will be required to open a GitHub accoun
 ### Reading:  
 Students will read a chapter each week from the online resource to prepare for class, which will take about 45 minutes to complete.  
 Practice questions:
-Students will complete weekly practice assignments that will reinforce the concept taught in class the previous week. The assignment should take approximately XX minutes a week to complete.
+Students will complete weekly practice assignments that will reinforce the concept taught in class the previous week. 
 <br>
 <br>
  
