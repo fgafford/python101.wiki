@@ -29,7 +29,7 @@ Typing.com typing practice.
 
 ### Typing:
 **Complete:**
-- Beginner Wrap Up (and everything up to it)
+- Q, Y, and P Keys (and everything up to it)
 
 
 > [Login](https://www.typing.com/student/login) with...   
