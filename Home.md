@@ -21,6 +21,9 @@ Typing.com typing practice.
 <br>
 ##Next Week (Due: 9/23/16)
 
+### Homework: 
+[Chapter 1 - Practice Questions: 1-10](https://automatetheboringstuff.com/chapter1/#calibre_link-2001)
+
 ### Reading:
 [Chapter 2 - automatetheboringstuff.com](https://automatetheboringstuff.com/chapter2/)
 
