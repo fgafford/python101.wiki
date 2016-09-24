@@ -14,7 +14,7 @@ Note: this is a catchup week and all students should have assignments listed bel
 
 ### Typing:
 **Complete:**
-- Q, Y, and P Keys (and everything up to it)
+- Beginner Wrap Up (and everything up to it)
 
 
 > [Login](https://www.typing.com/student/login) with...   
