@@ -12,6 +12,9 @@ Class | Date | Chapter | Subject | Homework/Practice
 3 | Sept 2 | - | Basic Syntax | 
 4 | Sept 9| - | Typing Catchup | typing.com : Beginner Wrap Up
 5 | Sept 16 | [Chapter 1](https://automatetheboringstuff.com/chapter1/) | Basic Syntax | typing.com : Beginner Review 2
-6 | **Sept 23** | [Chapter 2](https://automatetheboringstuff.com/chapter2/) | Flow Control | [Practice Questions: 1-10](https://automatetheboringstuff.com/chapter1/#calibre_link-2001) & typing.com : Q, Y, and P Keys
-7 | Sept 30 |  |  |
+6 | Sept 23 | [Chapter 2](https://automatetheboringstuff.com/chapter2/) | Flow Control | [Practice Questions: 1-10](https://automatetheboringstuff.com/chapter1/#calibre_link-2001) & typing.com : Q, Y, and P Keys
+7 | **Sept 30** | [Chapter 2](https://automatetheboringstuff.com/chapter2/) | Flow Control (pt.2) | [Practice Questions: 1-10](https://automatetheboringstuff.com/chapter2/#calibre_link-2110) & typing.com : Beginner Wrap Up
 8 | Oct 7 |  |  |
+9 | Oct 14 |  |  |
+10 | Oct 21 |  |  |
+
