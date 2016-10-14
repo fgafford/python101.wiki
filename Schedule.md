@@ -16,5 +16,6 @@ Class | Date | Chapter | Subject | Homework/Practice
 7 | Sept 30 | [Chapter 2](https://automatetheboringstuff.com/chapter2/) | Flow Control (pt.2) | [Practice Questions: 1-10](https://automatetheboringstuff.com/chapter2/#calibre_link-2110) & typing.com : Beginner Wrap Up
 8 | Oct 7 | [Chapter 2](https://automatetheboringstuff.com/chapter2/) | Flow Control (pt.2) | [Practice Questions: 1-10] (https://automatetheboringstuff.com/chapter2/#calibre_link-2110)
 9 | Oct 14 | [Chapter 2](https://automatetheboringstuff.com/chapter2/) | Flow Control (pt.2) | [Practice Questions: 1-10] (https://automatetheboringstuff.com/chapter2/#calibre_link-2110)
-10 | **Oct 21** | [Chapter 3](https://automatetheboringstuff.com/chapter23/) | Flow Control (pt.2) | [Practice Questions: 1-10](https://automatetheboringstuff.com/chapter3/#calibre_link-2198)
+10 | **Oct 21** | [Chapter 3](https://automatetheboringstuff.com/chapter23/) | Functions | 
+10 | Oct 28 | [Chapter 3](https://automatetheboringstuff.com/chapter23/) | Functions | [Practice Questions: 1-10](https://automatetheboringstuff.com/chapter3/#calibre_link-2198)
 
