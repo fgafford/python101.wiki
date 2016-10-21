@@ -14,7 +14,7 @@ All data for the class as well as class notes will be posted here. See pages lis
 [Chapter 3 - Practice Questions: 1-10](https://automatetheboringstuff.com/chapter3/#calibre_link-2198)
 -->
 Go ahead and do some more work on the guessing game that we started in class. I will put in some more on it soon. This is what we have so far:
-```
+```python
 import random;
 theNumber = random.randint(0,20)
 #print('the number: ', theNumber)
@@ -28,7 +28,7 @@ while theGuess != theNumber:
     print('take a guess between (1-20): [left: ' + str(guesses) + ']')
     theGuess = int(input())
 
-    if theGuess <= theNumber+2 and thenGuess >= theNumber-2
+    if theGuess <= theNumber+2 and theGuess >= theNumber-2
 
     
 #    if theGuess == theNumber:
