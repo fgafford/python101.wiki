@@ -30,6 +30,7 @@ while theGuess != theNumber:
 
     if theGuess == theNumber:
         print('You Win!')
+    # Here is the hot check see if you can make the warm and the cold check
     elif theGuess <= theNumber+2 and theGuess >= theNumber-2:
         print('Hot')
 
