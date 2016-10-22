@@ -28,7 +28,10 @@ while theGuess != theNumber:
     print('take a guess between (1-20): [left: ' + str(guesses) + ']')
     theGuess = int(input())
 
-    if theGuess <= theNumber+2 and theGuess >= theNumber-2
+    if theGuess == theNumber:
+        print('You Win!')
+    elif theGuess <= theNumber+2 and theGuess >= theNumber-2:
+        print('Hot')
 
     
 #    if theGuess == theNumber:
