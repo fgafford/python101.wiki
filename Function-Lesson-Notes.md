@@ -42,5 +42,10 @@ Functions allow us to call to them to get their value.
 We also showed that you are able to call functions from other functions that allow you to chain them together. Here was out first example:
 
 
-The call for milliseconds was like this: 
+The call for milliseconds was like this:  
 milisOld() -> secondsOld() -> minutesOld() -> hoursOld() -> daysOld()
+
+
+## Using functions in the quessing game
+Here is how we improved the guessing game with a function. REMEMBER see the comment at the top of the function. It tells us how the function works and what it will give us back.
+
