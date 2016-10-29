@@ -49,3 +49,47 @@ milisOld() -> secondsOld() -> minutesOld() -> hoursOld() -> daysOld()
 ## Using functions in the quessing game
 Here is how we improved the guessing game with a function. REMEMBER see the comment at the top of the function. It tells us how the function works and what it will give us back.
 
+```python
+import random;
+theNumber = random.randint(0,20)
+#print('the number: ', theNumber)
+
+
+theGuess = -10000 # they have to be wrong the first guess to start the loop
+guesses = 5
+
+# Set temp ranges
+hot = 2
+warm = 5
+cold = 7
+
+# isInRange
+#
+# Tells you if the 'guess' is within the 'temp' range
+#
+# isInRange(int, int) -> Boolean
+def isInRange(guess, temp):
+    return guess <= theNumber+temp and guess >= theNumber-temp
+
+
+while theGuess != theNumber:
+    print('take a guess between (1-20): [left: ' + str(guesses) + ']')
+    theGuess = int(input())
+
+    if theGuess == theNumber:
+        print('You Win!')
+    elif isInRange(theGuess, hot):
+        print('Hot')
+    elif isInRange(theGuess, warm):
+        print('warm')
+    elif isInRange(theGuess, cold):
+        print('cold')
+    else:
+        print('frozen')
+
+    guesses = guesses - 1
+        
+
+
+print('end')
+```
