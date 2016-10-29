@@ -35,3 +35,12 @@ print("Minutes old: ", minutesOld(years))
 print("Seconds old: ", secondsOld(years))
 print("Miliseconds old: ", milisOld(years))
 ```
+
+Functions allow us to call to them to get their value.
+
+## Chaining Function Calls
+We also showed that you are able to call functions from other functions that allow you to chain them together. Here was out first example:
+
+
+The call for milliseconds was like this: 
+milisOld() -> secondsOld() -> minutesOld() -> hoursOld() -> daysOld()
