@@ -18,7 +18,7 @@ Fix the problems before next class period and see if we can get our game running
 - Ask the user if they want to play again if they run out of guesses as well.
 
 #### The current code:
-'''python
+```python
 # The user wants to play when the program starts.... (duh!)
 play = True
 
@@ -97,7 +97,7 @@ while play:
 
 
     print('end')
-'''
+```
 
 ### Reading:
 [Chapter 4 - automatetheboringstuff.com](https://automatetheboringstuff.com/chapter4/)
