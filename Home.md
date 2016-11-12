@@ -7,15 +7,26 @@ All data for the class as well as class notes will be posted here. See pages lis
 ## Current Assignment (Due: 11/18/16)
 **Note**: All students should have assignments listed below complete by this coming Friday
 
-### Fix our bugs!
+## Fix our bugs!
 There are currently 2 bugs (that I know about) in our guessing game. They are: 
 - The game will not end if the user runs out of guesses....
 - The game causes an infinite loop when they player tries to play again.
 
-Fix the problems before next class period and see if we can get our game running smoothly again.
+### Fix the problems before next class period and see if we can get our game running smoothly again!
 
 #### Bonus: 
 - Ask the user if they want to play again if they run out of guesses as well.
+
+#### SUPER Bonus!:
+We have to ask the user if they want to play again 2 different places (after they win and after they lose).
+We should not repeat ourselves in our code (keep the code DRY -- Don't Repeat Yourself). Use a function to ask 
+the user if they want to play again.   
+**Hint:**  
+You should write the function so that is returns True or False for the user wanting to play again. Use the return value
+to determine if the game should loop again.
+  
+  
+  
 
 #### The current code:
 ```python
