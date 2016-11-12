@@ -8,14 +8,12 @@ All data for the class as well as class notes will be posted here. See pages lis
 **Note**: All students should have assignments listed below complete by this coming Friday
 
 ## Fix our bugs!
-There are currently 2 bugs (that I know about) in our guessing game. They are: 
-- The game will not end if the user runs out of guesses....
-- The game causes an infinite loop when they player tries to play again.
-
-### Fix the problems before next class period and see if we can get our game running smoothly again!
-
-#### Bonus: 
-- Ask the user if they want to play again if they run out of guesses as well.
+So... the infinite loop was a really involved issue and I have fixed that. Remind me and I will tell you about it. 
+There is still a bug we need to fix: 
+- The game will not end if the user runs out of guesses....   
+- We don't ask the user if they want to play again if they lose 
+  
+### Fix the problem before next class period and see if we can get our game running smoothly again!
 
 #### SUPER Bonus!:
 We have to ask the user if they want to play again 2 different places (after they win and after they lose).
