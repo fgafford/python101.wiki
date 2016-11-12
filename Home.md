@@ -75,27 +75,9 @@ while play:
         else:
             print('frozen')
 
-
-        if theGuess < theNumber:
-            print('too low')
-        elif theGuess > theNumber:
-            print('too high')
-        elif theGuess != theNumber:
-            print('You lose')
-
-
-        
-
-
-
-
-            
-            print('try again')
-
+        print('try again')
         guesses = guesses - 1
             
-
-
     print('end')
 ```
 
