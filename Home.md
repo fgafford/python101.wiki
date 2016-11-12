@@ -34,7 +34,7 @@ to determine if the game should loop again.
 play = True
 
 # Loop as long as the player wants to play
-while play: 
+while play:
 
     import random;
     theNumber = random.randint(0,20)
@@ -59,24 +59,24 @@ while play:
 
 
     while theGuess != theNumber:
-        print('take a guess between (1-20): [left: ' + str(guesses) + ']')
-
         try:
+            print('take a guess between (1-20): [left: ' + str(guesses) + ']')
             theGuess = int(input())
         except:
-            print('I need a REAL number, YO!')
-            continue
+           print('I need a REAL number, YO!')
+           continue
 
 
         if theGuess == theNumber:
             print('You Win!')
             print('Do you want to play again?(y/n)')
-            input = input()
-            if input == 'y':
+            again = input()
+            if again == 'y':
                 play = True
-            else: 
+                break
+            else:
                 play = False
-                
+
         elif isInRange(theGuess, hot):
             print('Hot')
         elif isInRange(theGuess, warm):
@@ -88,7 +88,7 @@ while play:
 
         print('try again')
         guesses = guesses - 1
-            
+
     print('end')
 ```
 
