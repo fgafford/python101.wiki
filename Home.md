@@ -71,7 +71,6 @@ while play:
             again = input()
             if again == 'y':
                 play = True
-                break
             else:
                 play = False
 
