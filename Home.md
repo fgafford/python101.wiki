@@ -1,17 +1,103 @@
 # BCS: Computer Class
 All data for the class as well as class notes will be posted here. See pages listed on right for schedule and more details.
 <br>
-  
-   
-## Functions Follow up
 
-Go ahead and see the notes from class here:  
-### [Link to notes form functions lesson](https://github.com/fgafford/python101/wiki/Function-Lesson-Notes)
   
   
-  
-## Current Assignment (Due: 11/4/16)
+## Current Assignment (Due: 11/18/16)
 **Note**: All students should have assignments listed below complete by this coming Friday
+
+### Fix our bugs!
+There are currently 2 bugs (that I know about) in our guessing game. They are: 
+- The game will not end if the user runs out of guesses....
+- The game causes an infinite loop when they player tries to play again.
+
+Fix the problems before next class period and see if we can get our game running smoothly again.
+
+#### Bonus: 
+- Ask the user if they want to play again if they run out of guesses as well.
+
+#### The current code:
+'''python
+# The user wants to play when the program starts.... (duh!)
+play = True
+
+# Loop as long as the player wants to play
+while play: 
+
+    import random;
+    theNumber = random.randint(0,20)
+    #print('the number: ', theNumber)
+
+
+    theGuess = -10000 # they have to be wrong the first guess to start the loop
+    guesses = 5
+
+    # Set temp ranges
+    hot = 2
+    warm = 5
+    cold = 7
+
+    # isInRange
+    #
+    # Tells you if the 'guess' is within the 'temp' range
+    #
+    # isInRange(int, int) -> Boolean
+    def isInRange(guess, temp):
+        return guess <= theNumber+temp and guess >= theNumber-temp
+
+
+    while theGuess != theNumber:
+        print('take a guess between (1-20): [left: ' + str(guesses) + ']')
+
+        try:
+            theGuess = int(input())
+        except:
+            print('I need a REAL number, YO!')
+            continue
+
+
+        if theGuess == theNumber:
+            print('You Win!')
+            print('Do you want to play again?(y/n)')
+            input = input()
+            if input == 'y':
+                play = True
+            else: 
+                play = False
+                
+        elif isInRange(theGuess, hot):
+            print('Hot')
+        elif isInRange(theGuess, warm):
+            print('warm')
+        elif isInRange(theGuess, cold):
+            print('cold')
+        else:
+            print('frozen')
+
+
+        if theGuess < theNumber:
+            print('too low')
+        elif theGuess > theNumber:
+            print('too high')
+        elif theGuess != theNumber:
+            print('You lose')
+
+
+        
+
+
+
+
+            
+            print('try again')
+
+        guesses = guesses - 1
+            
+
+
+    print('end')
+'''
 
 ### Reading:
 [Chapter 4 - automatetheboringstuff.com](https://automatetheboringstuff.com/chapter4/)
