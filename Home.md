@@ -11,6 +11,7 @@ All data for the class as well as class notes will be posted here. See pages lis
 So... the infinite loop was a really involved issue and I have fixed that. Remind me and I will tell you about it. 
 There is still a bug we need to fix: 
 - The game will not end if the user runs out of guesses....   
+- There is some extra printing of text that we shuold not see after the user chooses y or n to play again.
 - We don't ask the user if they want to play again if they lose 
   
 ### Fix the problem before next class period and see if we can get our game running smoothly again!
