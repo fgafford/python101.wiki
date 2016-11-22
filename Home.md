@@ -21,11 +21,11 @@ for thing in things:
 
 print('The ints in the list are: ', ints)
 ```  
-**Challenge**:
+**Challenge**:  
 Get the program to show us all the things that are not Integers in another list:
 Example:
 > The ints in the list are:  [1, 0, 5, 10]  
-> The other things:  ['bread', 4.54, 'catipillar', '$', ':']  
+> The other things:  ['bread', 4.54, 'caterpillar', '$', ':']  
   
   
   
