@@ -42,6 +42,7 @@ for number in numbers:
         if number in unique:
             print( number, 'is in here more then once')
         else:
+            # Did not find in list... then add it!
             unique.append(number)
 
 print('end')
@@ -66,6 +67,9 @@ Example:
 ...  
 1, 1, 2, 3, 5, 8, 13  
 
+**Hint:**
+Remember that you can get the number at the end of a list using a negative index (ex: list[-1], list[-2])
+
 **More Bonus:** (+10 more points)   
 Do the same thing except ask the user how many numbers they want returned. If user enters 5 only return the 1st 5 Fibonacci numbers. If user enters 15 return the first 15 Fibonacci numbers.
   
@@ -81,10 +85,14 @@ listB = [1,2,3,7,9,13,14,55,67,98,101,300]
 # Example output:
 #       [1,2,3,13,55]
 ```
+**Hint:**
+Use:
+> for i in range(number)
+>     print('i: ', i)
+As an easy way to make a loop as long as you like.
 
 
-
-
+And... if you have not already....
 ### Reading:
 [Chapter 4 - automatetheboringstuff.com](https://automatetheboringstuff.com/chapter4/)
 
