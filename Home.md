@@ -85,10 +85,10 @@ listB = [1,2,3,7,9,13,14,55,67,98,101,300]
 # Example output:
 #       [1,2,3,13,55]
 ```
-**Hint:**
+**Hint:**  
 Use:
 ```python
-for i in range(number)  
+for i in range(variable)  
     print('i: ', i)
 ```
 As an easy way to make a loop as long as you like.
