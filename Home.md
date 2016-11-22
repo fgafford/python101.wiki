@@ -47,11 +47,11 @@ for number in numbers:
 
 print('end')
 ```
-**Challenge:**
+**Challenge:**  
 Make a program from this one that gives back only unique numbers.
   
   
-# Challenges
+# Other Challenges
 The following are some challenges you can work on over the long break. I will award 10pts extra credit to each one completed. 
 
 ### Fibonacci:
