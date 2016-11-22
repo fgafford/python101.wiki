@@ -87,8 +87,10 @@ listB = [1,2,3,7,9,13,14,55,67,98,101,300]
 ```
 **Hint:**
 Use:
-> for i in range(number)
->     print('i: ', i)
+```python
+for i in range(number)  
+    print('i: ', i)
+```
 As an easy way to make a loop as long as you like.
 
 
