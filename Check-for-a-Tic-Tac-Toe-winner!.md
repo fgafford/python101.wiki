@@ -18,5 +18,28 @@ Horizontal line: 0,1,2 -> board[0],board[1],board[2]
 Vertical line: 0,3,6 -> board[0],board[3],board[6]  
 Diagonal line: 0,4,8 -> board[0],board[4],board[8]  
 
+## Your mission:
+Go ahead and write the checkForWin function that takes a board and returns True if there is a winning set of moves on it and False if there are not a winning set of moves on it:
+```python
+# checkForWin
+#
+# Checks to see if a board has a winning combination
+# of moves. It will return True when there is a winning
+# combination present on the board.
+#
+# Board -> Boolean
+def checkForWin(b):
+    # Code goes here
+
+```
+
+
+## Test your function!
+One thing that is super important to do is to test our code to see if it works the way that it should. One way to do this is to play a whole lot of Tic-Tac-Toe with it every time we make any change. That is hard and boring. A better way is to write code that tests it for us!   
+  
+Download this file. Copy and paste in your checkForWhen function and run in on the command line. It will run a number of test to see if your function works and gives the right answer. 
+
+
+Go ahead and look over the test program and see how it was written. See how we use a number of dummy boards to see if the function does what it should with them.
 
 ## As far as we got in class together
