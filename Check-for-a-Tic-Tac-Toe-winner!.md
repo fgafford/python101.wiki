@@ -13,7 +13,7 @@ Our board looks like this (locations in the list)
 | 3 | 4 | 5 |
 | 6 | 7 | 8 |
 
-So... some example are:
+So... some example are:  
 Horizontal line: 0,1,2 -> board[0],board[1],board[2]  
 Vertical line: 0,3,6 -> board[0],board[3],board[6]  
 Diagonal line: 0,4,8 -> board[0],board[4],board[8]  
