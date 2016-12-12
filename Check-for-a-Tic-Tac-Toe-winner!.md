@@ -37,8 +37,8 @@ def checkForWin(b):
 ## Test your function!
 One thing that is super important to do is to test our code to see if it works the way that it should. One way to do this is to play a whole lot of Tic-Tac-Toe with it every time we make any change. That is hard and boring. A better way is to write code that tests it for us!   
   
-Download this file. Copy and paste in your checkForWhen function and run in on the command line. It will run a number of test to see if your function works and gives the right answer. 
-
+Copy this file. Copy and paste in your checkForWhen function and run in on the command line. It will run a number of test to see if your function works and gives the right answer. 
+**[checkForWin Test Program](https://raw.githubusercontent.com/fgafford/python101/master/Tic-Tac-Toe/checkForWinTest.py)**
 
 Go ahead and look over the test program and see how it was written. See how we use a number of dummy boards to see if the function does what it should with them.
 
