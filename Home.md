@@ -36,15 +36,17 @@ def printBoard(board):
 #
 # Sting (pName)-> Int (Players move 0-8)
 def getPlayerMove(pName):
-    # 1. Complete this method!
+	print(pName,'Make a move (Choose a number beteen 0-8):')
+	# make sure to parse into an int
+	return int(input())
 
 # Place players symbol on the board
 # pSymbol (String) : The players symbol
 # location (int) : The index the user want to place their symbol at 
 #
 # String (players symbol), Int (location of the move) -> None
-def playMove(pSymbol, location):
-    # 2. Complete this method!
+def playMove(symbol, location):
+    board[location] = symbol
 
 
 # The actual game loop!
