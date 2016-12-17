@@ -2,23 +2,24 @@
 All data for the class as well as class notes will be posted here. See pages listed on right for schedule and more details.
 <br>
 
-## Assignment (Due: 12/16/16)  
-  
-## Tic-Tac-Toe Game
-We started working on a Tic-Tac-Toe game in class. We are not working on the function that will tell us if someone has won the game or not. 
+**We will not have class again till Jan. 13, 2017.**
 
-### See the homework for the checkForWin function here:  
-### [CheckForWin function homework](https://github.com/fgafford/python101/wiki/Check-for-a-Tic-Tac-Toe-winner!)
-
-
-<!--
+# Have a Merry Christmas!
+<br/>
+<br/>
+<br/>
+## Assignment (Due: 1/13/17)  
 
 **Note**: All students should have assignments listed below complete by date listed above
 
 ### Reading:
-[Chapter 4 - automatetheboringstuff.com](https://automatetheboringstuff.com/chapter4/)
+[Chapter 5 - automatetheboringstuff.com](https://automatetheboringstuff.com/chapter5/)
 
 ### Homework:
-[Chapter 4 - Practice Questions: 1-10](http://automatetheboringstuff.com/chapter4/#calibre_link-2327) 
+[Chapter 5 - Practice Questions: 1-8](https://automatetheboringstuff.com/chapter5/#calibre_link-2419)  
 
--->
+---
+## Make sure to see the updates posted at the bottom for out Tic-Tac-Toe Game
+### [Tic-Tak-Toe updates and code posted](https://github.com/fgafford/python101/wiki/Check-for-a-Tic-Tac-Toe-winner!)
+
+
