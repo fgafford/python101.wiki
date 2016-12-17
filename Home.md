@@ -21,5 +21,5 @@ All data for the class as well as class notes will be posted here. See pages lis
 ---
 ## Make sure to see the updates posted at the bottom for out Tic-Tac-Toe Game
 ### [Tic-Tak-Toe updates and code posted](https://github.com/fgafford/python101/wiki/Check-for-a-Tic-Tac-Toe-winner!)
-
+Answers are at the bottom of the page.
 
