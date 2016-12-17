@@ -4,7 +4,7 @@ All data for the class as well as class notes will be posted here. See pages lis
 
 **We will not have class again till Jan. 13, 2017.**
 
-# Have a Merry Christmas!
+![pic](http://bestanimations.com/Holidays/Christmas/merrychristmas/have-a-merry-christmas-everyone-wishes-greetings-animated-gif-image.gif)
 <br/>
 <br/>
 <br/>
