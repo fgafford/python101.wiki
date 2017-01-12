@@ -2,12 +2,6 @@
 All data for the class as well as class notes will be posted here. See pages listed on right for schedule and more details.
 <br>
 
-**We will not have class again till Jan. 13, 2017.**
-
-![pic](http://bestanimations.com/Holidays/Christmas/merrychristmas/have-a-merry-christmas-everyone-wishes-greetings-animated-gif-image.gif)
-<br/>
-<br/>
-<br/>
 ## Assignment (Due: 1/13/17)  
 
 **Note**: All students should have assignments listed below complete by date listed above
