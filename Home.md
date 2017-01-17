@@ -3,7 +3,7 @@ All data for the class as well as class notes will be posted here. See pages lis
 <br>
 
 ## Assignment (Due: 1/13/17)  
-
+  
 **Note**: All students should have assignments listed below complete by date listed above
 
 ### Reading:
@@ -11,3 +11,9 @@ All data for the class as well as class notes will be posted here. See pages lis
 
 ### Homework:
 [Chapter 5 - Practice Questions: 1-8](https://automatetheboringstuff.com/chapter5/#calibre_link-2419)  
+
+
+<!-- 
+Good Practice:
+http://www.practicepython.org/ 
+-->
