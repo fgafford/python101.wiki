@@ -94,6 +94,9 @@ printInventory()
 
 ```
 
+If you are really feeling up to it. Go ahead and do the practice projects (#1 & #2) [HERE]() (they are along the same lines as what is above). 
+
+
 ### Reading:
 [Chapter 5 - automatetheboringstuff.com](https://automatetheboringstuff.com/chapter5/)
 
