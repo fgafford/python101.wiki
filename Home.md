@@ -6,7 +6,9 @@ All data for the class as well as class notes will be posted here. See pages lis
   
 **Note**: All students should have assignments listed below complete by date listed above
 
-You are responsible for helping create an adventure quest game. You have been tasked with building the program that manages the users inventory. You need to go ahead and complete the following functions to help complete the game. YOU can download the source HERE:
+You are responsible for helping create an adventure quest game. You have been tasked with building the program that manages the users inventory. You need to go ahead and complete the following functions to help complete the game.   
+  
+You can download the source [HERE](https://raw.githubusercontent.com/fgafford/python101/master/dictonaries/inventory.py)
 
 ```python
 inventory = {
