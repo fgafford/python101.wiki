@@ -2,107 +2,41 @@
 All data for the class as well as class notes will be posted here. See pages listed on right for schedule and more details.
 <br>
 
-## Assignment (Due: 1/13/17)  
+<!-- 
+## Assignment (Due: 1/13/17) 
   
 **Note**: All students should have assignments listed below complete by date listed above
+-->
 
-You are responsible for helping create an adventure quest game. You have been tasked with building the program that manages the users inventory. You need to go ahead and complete the following functions to help complete the game.   
-  
-You can download the source [HERE](https://raw.githubusercontent.com/fgafford/python101/master/dictonaries/inventory.py)
+OK all, we are ready to start applying some of this code stuff to something cool. 
 
-```python
-inventory = {
-    'gold' : 500,
-    'pouch' : ['flint', 'twine', 'gemstone'],
-    'backpack' : ['xylophone','dagger', 'bedroll','bread loaf']
-}
+There is a little need for setup before we are able to start making graphical programs. 
 
+You will need to open the terminal on your machine and enter the following commands (past each line one at a time):
 
-'''
-# 1. Print out all the things the user has
-Example:
-gold: 500
-pouch: ['xylophone', 'dagger', 'bedroll', 'bread loaf']
-backpack: ['xylophone', 'dagger', 'bedroll', 'bread loaf']
-'''
-print('# 1')
-def printInventory():
-	# ... your code here ...
+1. sudo apt-get install python3-pip python3-dev build-essential
+> You will be asked for a password... its 'python'
 
-printInventory()
+2. sudo pip3 install --upgrade pip
+
+3. pip3 install pygame
 
 
-'''
-# 2. Make an addGold fuction and increase the players gold by 250 and then print out the new inventory
-Example output:
-gold: 750
-pouch: ['flint', 'twine', 'gemstone']
-backpack: ['xylophone', 'dagger', 'bedroll', 'bread loaf']
-'''
-print('# 2')
-def addGold(amount):
-	# ... your code here ...
+So... what was all that. We installed 2 things:
+1. pip
+This is a package manager. It takes care of downloading code that we want to borrow in out code. In order to use this borrowed code (package) we will use the 'import' statement. Remember when we used it to make random numbers?
 
-addGold(250)
-printInventory()
+2. pygame
+Pygame is a library that allows us to interact with the graphics processor. This is code that stands between us and the part of the computer that is able to generate graphics. 
 
 
-'''
-# 3. Make an addToBackpack fuction and add a flute before printing out the new inventory.
-Example output:
-gold: 750
-pouch: ['flint', 'twine', 'gemstone']
-backpack: ['xylophone', 'dagger', 'bedroll', 'bread loaf','flute']
-'''
-print('# 3')
-def addToBackpack(item):
-	# ... your code here ...
-
-addToBackpack('flute')
-printInventory()
-
-
-'''
-# 4. Make a removeFromBackpack function and remove the bread load from the players pack and print the new inventory
-Example output:
-gold: 750
-pouch: ['flint', 'twine', 'gemstone']
-backpack: ['xylophone', 'dagger', 'bedroll', 'flute']
-'''
-print('# 4')
-def removeFromBackpack(item):
-	# ... your code here ...
-
-removeFromBackpack('bread loaf')
-printInventory()
-
-'''
-Bonus:
-Make a moveToBackpack function that takes an item from the pouch and moves it to the backpack.
-Move the flint to the backpack and print out the inventory.
-Example output:
-gold: 750
-pouch: ['twine', 'gemstone']
-backpack: ['xylophone', 'dagger', 'bedroll', 'flute', 'flint']
-'''
-print('# Bonus:')
-def moveToBackpack(item):
-	# ... your code here ...
-
-moveToBackpack('flint')
-printInventory()
-
-```
-
-## If you are really feeling up to it. Go ahead and do the practice projects (#1 & #2) [HERE](https://automatetheboringstuff.com/chapter5/#calibre_link-2438) (they are along the same lines as what is above). 
-
-
+<!--
 ### Reading:
 [Chapter 5 - automatetheboringstuff.com](https://automatetheboringstuff.com/chapter5/)
 
 ### Homework:
 [Chapter 5 - Practice Questions: 1-8](https://automatetheboringstuff.com/chapter5/#calibre_link-2419)  
-
+-->
 
 <!-- 
 Good Practice:
