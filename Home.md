@@ -12,12 +12,12 @@ OK all, we are ready to start applying some of this code stuff to something cool
 
 There is a little need for setup before we are able to start making graphical programs. 
 
-You will need to open the terminal on your machine and enter the following commands (past each line one at a time):
+You will need to open the terminal on your machine and enter the following commands (past each line one at a time, do not include the number and period):
 
 **1. sudo apt-get install python3-pip python3-dev build-essential**
 > You will be asked for a password... its 'python'
 
-**2. sudo pip3 install --upgrade pip**
+**2. pip3 install --upgrade pip**
 
 **3. pip3 install pygame**
 
