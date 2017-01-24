@@ -22,11 +22,12 @@ You will need to open the terminal on your machine and enter the following comma
 **3. pip3 install pygame**
 
 
-So... what was all that. We installed 2 things:
-1. pip
-This is a package manager. It takes care of downloading code that we want to borrow in out code. In order to use this borrowed code (package) we will use the 'import' statement. Remember when we used it to make random numbers?
+So... what was all that. We installed 2 things:  
+1. pip  
+This is a package manager. It takes care of downloading code that we want to borrow in out code. In order to use this borrowed code (package) we will use the 'import' statement. Remember when we used it to make random numbers?  
 
-2. pygame
+
+2. pygame  
 Pygame is a library that allows us to interact with the graphics processor. This is code that stands between us and the part of the computer that is able to generate graphics. 
 
 
