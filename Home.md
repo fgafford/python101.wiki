@@ -8,9 +8,35 @@ All data for the class as well as class notes will be posted here. See pages lis
 **Note**: All students should have assignments listed below complete by date listed above
 -->
 
-OK all, we are ready to start applying some of this code stuff to something cool. 
+# Notice:
+> I will be on vacation for the next 2 weeks. You will have Mr. Laws (who knows a lot more about graphics then I do)
+> teaching you all how to get up and running with making graphical programs. 
 
-There is a little need for setup before we are able to start making graphical programs. 
+<br>
+<br>
+## Tutorial for getting started with making games!
+
+Go ahead and read ahead so you will be ready for class:  
+http://codentronix.com/2011/04/20/a-fast-introduction-to-pygame/
+  
+<br>
+<br>
+## Downloads to the games we looked at last week:
+You can download and run the games that we looked at last week. Notice that you are able to open the .py file and see all the code that the game creator used to make the game. Isn't it cool that the game author allows us to see their code so we can learn from it!
+
+**3D Cube**  
+http://pygame.org/project-Rotating+3D+Cube-1859-.html   
+Download the zip and unzip it (Google it if you are not sure), then run it with **python3 rotating_cube.py**  
+<br>
+**Pacewar (Space shooter)**   
+http://www.pygame.org/project-Pacewar-2927-5050.html  
+Download the 'Source' link. Use Archive Manager to unpack it and run it with **python3 *.py** 
+
+This game has had an update since we saw it last. It is in active development.  
+
+<br>
+<br>
+## Install pygame instructions:
 
 You will need to open the terminal on your machine and enter the following commands (past each line one at a time, do not include the number and period):
 
