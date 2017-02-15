@@ -1,6 +1,6 @@
 # BCS: Computer Class
-All data for the class as well as class notes will be posted here. See pages listed on right for schedule and more details.
-<br>
+<!-- All data for the class as well as class notes will be posted here. See pages listed on right for schedule and more details.
+<br> -->
 
 <!-- 
 ## Assignment (Due: 1/13/17) 
@@ -8,10 +8,10 @@ All data for the class as well as class notes will be posted here. See pages lis
 **Note**: All students should have assignments listed below complete by date listed above
 -->
 
-Hi all!
-Hope that the lessons with Mr. Laws were good. We have no homework this week!
-
-Come excited and ready to learn this coming week. We will dive in deep here pretty soon. 
+### Hi all!  
+### Hope that the lessons with Mr. Laws were good. We have no homework this week!  
+  
+### Come excited and ready to learn this coming week. We will dive in deep here pretty soon.   
 
 <br>
 <br>
