@@ -8,9 +8,10 @@ All data for the class as well as class notes will be posted here. See pages lis
 **Note**: All students should have assignments listed below complete by date listed above
 -->
 
-# Notice:
-> I will be on vacation for the next 2 weeks. You will have Mr. Laws (who knows a lot more about graphics then I do)
-> teaching you all how to get up and running with making graphical programs. 
+Hi all!
+Hope that the lessons with Mr. Laws were good. We have no homework this week!
+
+Come excited and ready to learn this coming week. We will dive in deep here pretty soon. 
 
 <br>
 <br>
