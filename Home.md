@@ -23,7 +23,7 @@ Blender is a powerful 3D rendering application that allows you to build 3D objec
 #### I will try to make it to the homeroom time this Friday to help you all get it installed if you are having issues.
 
 ## Getting started videos:
-Go ahead and open Blender (once installed) and go through this video here:
+Go ahead and open Blender (once installed) and go through this video here:  
 [Getting stated with Blender](https://cgcookie.com/lesson/first-steps-with-blender/)
   
 If you are having fun and want to learn more feel free to click "next lesson" and keep learning.
