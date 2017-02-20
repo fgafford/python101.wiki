@@ -30,7 +30,7 @@ If you are having fun and want to learn more feel free to click "next lesson" an
 
 
 ### More info on things: 
-[Blender official site](https://www.blender.org/)
+[Blender official site](https://www.blender.org/)  
 [Guide we will follow for using Blender](https://www.maketecheasier.com/blender-3d-basics-the-getting-started-guide/)
 
 
