@@ -16,13 +16,13 @@ Students, we are going to go ahead and just right into 3d modeling software so t
 We are going to be using a modeling tool call Blender. 
 
 ## Install Blender:  
-https://www.youtube.com/watch?v=ilcZ_oy5rw0[https://www.youtube.com/watch?v=ilcZ_oy5rw0]  
+https://www.youtube.com/watch?v=ilcZ_oy5rw0
   
 Blender is a powerful 3D rendering application that allows you to build 3D objects and environments. It also has a game engine and allows us to write game logic in python!!!
 
 ## Getting started videos:
 Go ahead and open Blender (once installed) and go through this video here:
-(https://cgcookie.com/lesson/first-steps-with-blender/)[https://cgcookie.com/lesson/first-steps-with-blender/]  
+https://cgcookie.com/lesson/first-steps-with-blender/
   
 If you are having fun and want to learn more feel free to click "next lesson" and keep learning.
 
