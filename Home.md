@@ -29,10 +29,9 @@ Go ahead and open Blender (once installed) and go through this video here:
 If you are having fun and want to learn more feel free to click "next lesson" and keep learning.
 
 
-### More info on things: 
+### More info on things:  
+[Guide we will follow for using Blender](https://www.maketecheasier.com/blender-3d-basics-the-getting-started-guide/)  
 [Blender official site](https://www.blender.org/)  
-[Guide we will follow for using Blender](https://www.maketecheasier.com/blender-3d-basics-the-getting-started-guide/)
-
 
 
 
