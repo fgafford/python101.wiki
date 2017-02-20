@@ -8,7 +8,7 @@
 -->
 
 <!-- Main Message --> 
-## Lets get started.
+## Lets start the fun stuff!
 
 Students, we are going to go ahead and just right into 3d modeling software so that we have time to hopefully make some cool things.   
   
