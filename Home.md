@@ -6,13 +6,14 @@
   
 **Note**: All students should have assignments listed below complete by date listed above
 -->
+# Bring your computers Friday so I can help you get set up with Blender if you cannot get it working as described below
+  
 
 <!-- Main Message --> 
 ## Lets start the fun stuff!
 
 Students, we are going to go ahead and just right into 3d modeling software so that we have time to hopefully make some cool things.   
-  
-  
+     
 We are going to be using a modeling tool call Blender. 
 
 ## Install Blender:  
