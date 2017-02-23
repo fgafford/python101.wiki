@@ -33,8 +33,8 @@ If you are having fun and want to learn more feel free to click "next lesson" an
 ### More info on things:  
 [Guide we will follow for using Blender](https://www.maketecheasier.com/blender-3d-basics-the-getting-started-guide/)  
 [Blender official site](https://www.blender.org/)  
-
-
+[Cool inspiration for graphics](https://www.dwitter.net/)
+> Each one of the visuals here is done with a single function! The function input is based on time so you can get a consistently changing value.
 
 
 <!--
