@@ -6,44 +6,41 @@
   
 **Note**: All students should have assignments listed below complete by date listed above
 -->
-# Bring your computers Friday so I can help you get set up with Blender if you cannot get it working as described below
   
 
 <!-- Main Message --> 
-## Lets start the fun stuff!
+## Getting up to speed with Blender
 
-Students, we are going to go ahead and just right into 3d modeling software so that we have time to hopefully make some cool things.   
-     
-We are going to be using a modeling tool call Blender. 
+We are going to go ahead and jump into blender this week. This week will be mostly getting used to Blender and getting to know out way around.
 
-## Install Blender:  
-[Install Blender for Ubuntu](https://www.youtube.com/watch?v=ilcZ_oy5rw0)
+### I highly suggest you bring a mouse with a scroll wheel. They are very cheap and buy one if you do not have one. They make it MUCH easier to get around and edit things in Blender.
+
+## Videos to watch:
+**Go ahead and watch the following [video tutorials](http://gryllus.net/Blender/Lessons/Lesson01.html):**   
+01-01  
+01-02  
+01-03  
+01-04  
+01-05  
+01-06  
   
-Blender is a powerful 3D rendering application that allows you to build 3D objects and environments. It also has a game engine and allows us to write game logic in python!!!
+We will get in and start getting objects made in Blender. 
 
-#### I will try to make it to the homeroom time this Friday to help you all get it installed if you are having issues.
-
-## Getting started videos:
-Go ahead and open Blender (once installed) and go through this video here:  
-[Getting stated with Blender](https://cgcookie.com/lesson/first-steps-with-blender/)
-  
-If you are having fun and want to learn more feel free to click "next lesson" and keep learning.
+**A few things to note:**
+- The "laptop" mode can be found under: File -> User Preferences -> Input -> Emulate Numpad  
+- Notice that the hover helps (when you hover on a button) give us Python code!!!
 
 
-### More info on things:  
-[Guide we will follow for using Blender](https://www.maketecheasier.com/blender-3d-basics-the-getting-started-guide/)  
-[Blender official site](https://www.blender.org/)  
-[Cool inspiration for graphics](https://www.dwitter.net/)
-> Each one of the visuals here is done with a single function! The function input is based on time so you can get a consistently changing value.
-
+<!-- Future Blender Guide: -->
+<!-- [Guide we will follow for using Blender](https://www.maketecheasier.com/blender-3d-basics-the-getting-started-guide/)   -->
 
 <!--
 ### Reading:
-[Chapter 5 - automatetheboringstuff.com](https://automatetheboringstuff.com/chapter5/)
+
 
 ### Homework:
-[Chapter 5 - Practice Questions: 1-8](https://automatetheboringstuff.com/chapter5/#calibre_link-2419)  
 -->
+
 <!-- 
 Good Practice:
 http://www.practicepython.org/ 
