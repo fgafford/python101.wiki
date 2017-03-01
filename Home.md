@@ -27,7 +27,10 @@ We are going to go ahead and jump into blender this week. This week will be most
 We will get in and start getting objects made in Blender. 
 
 **A few things to note:**
-- The "laptop" mode can be found under: File -> User Preferences -> Input -> Emulate Numpad  
+- The "laptop" mode can be found under:   
+
+> File -> User Preferences -> Input -> Emulate Numpad    
+
 - Notice that the hover helps (when you hover on a button) give us Python code!!!
 
 
