@@ -1,6 +1,4 @@
 # BCS: Computer Class
-<!-- All data for the class as well as class notes will be posted here. See pages listed on right for schedule and more details.
-<br> -->
 <!-- 
 ## Assignment (Due: 1/13/17) 
   
@@ -23,9 +21,10 @@ We are going to go ahead and jump into blender this week. This week will be most
 01-04  
 01-05  
 01-06  
-  
-We will get in and start getting objects made in Blender. 
 
+The videos are of an older version of Blender but most of it is the same and the videos are very thorough.
+<br>
+<br>
 **A few things to note:**
 - The "laptop" mode can be found under:   
 
