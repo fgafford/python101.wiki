@@ -46,4 +46,7 @@ The videos are of an older version of Blender but most of it is the same and the
 <!-- 
 Good Practice:
 http://www.practicepython.org/ 
+
+Learn code in gaming: (Awesome!)
+https://www.codingame.com/start
 -->
