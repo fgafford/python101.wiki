@@ -29,6 +29,8 @@ We are studying things you collectively said you wanted to learn about. This is 
 01-14  
 01-15    
 
+**Blender cheatsheet can be found at link at bottom of this page**
+
 ## Homework:   
 Add shapes to the Blender Monkey to get it to look like this:  
 <img src="http://gryllus.net/Blender/Exercises/Exercise01.png"></img>
@@ -38,8 +40,7 @@ Add multiple lamps to the scene so that we are able to see our money in its full
   
 <br>
 <br>
-<br>
-Course Materials:  
+**Course Materials:** 
 [http://gryllus.net/Blender/3D.html](http://gryllus.net/Blender/3D.html) (Blender Cheatsheet is on this page)
 
 
