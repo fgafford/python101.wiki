@@ -13,8 +13,6 @@
 Each student will be receiving a participation grade for attempting the homework. If you 
 attempt the homework you will get full credit... if you show up empty handed you will receive a 0 for that week.
   
-**Comment to those who do not like this policy:**  
-We are studying things you collectively said you wanted to learn about. This is fun work... and, practice makes perfect.
 
 
 ## Videos to watch:
