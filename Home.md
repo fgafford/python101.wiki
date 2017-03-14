@@ -16,25 +16,23 @@ attempt the homework you will get full credit... if you show up empty handed you
 
 
 ## Videos to watch:
-**Go ahead and watch the following [video tutorials](http://gryllus.net/Blender/Lessons/Lesson01.html):**   
-01-07  
-01-08  
-01-09  
-01-10  
-01-11  
-01-12  
-01-13  
-01-14  
-01-15    
+**Go ahead and watch the following [video tutorials](http://gryllus.net/Blender/Lessons/Lesson02.html):**   
+All lesson 2 videos  
+02-01 through 02-13  
+(Some of this may be review... get the gist and go into making the castle - below)
 
 **Blender cheatsheet can be found at link at bottom of this page**
-
-## Homework:   
-Add shapes to the Blender Monkey to get it to look like this:  
-<img src="http://gryllus.net/Blender/Exercises/Exercise01.png"></img>
+<br>
+<br>
+## Homework:      
+Lets [build a castle!](http://gryllus.net/Blender/PDFTutorials/02ACastleModeling_iTunesU/CastleModeling.pdf)  
+<img src="http://gryllus.net/Blender/PDFTutorials/02ACastleModeling_iTunesU/CastleModelingPDFicon.png"></img>  
+This is a lot of work for the castle... Do your best. It should be a really fun project.
  
+<br>
+<br>
 ## Extra Credit:
-Add multiple lamps to the scene so that we are able to see our money in its full beauty.  
+If you are REALLY zealous... go ahead and do the castle texture on the lesson 2 page.
   
 <br>
 <br>
