@@ -28,9 +28,9 @@ All lesson 2 videos
 Lets [build a castle!](http://gryllus.net/Blender/PDFTutorials/02ACastleModeling_iTunesU/CastleModeling.pdf)  
 <img src="http://gryllus.net/Blender/PDFTutorials/02ACastleModeling_iTunesU/CastleModelingPDFicon.png"></img>  
 This is a lot of work for the castle... Do your best. It should be a really fun project.
- 
+
 <br>
-<br>
+
 ## Extra Credit:
 If you are REALLY zealous... go ahead and do the castle texture on the lesson 2 page.
   
