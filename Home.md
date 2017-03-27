@@ -1,18 +1,14 @@
 # BCS: Computer Class
 <!-- 
-## Assignment (Due: 1/13/17) 
+## Assignment (Due: 3/31/17) 
   
 **Note**: All students should have assignments listed below complete by date listed above
 -->
   
 
 <!-- Main Message --> 
-## Getting up to speed with Blender
-
-### Homework will be graded
-Each student will be receiving a participation grade for attempting the homework. If you 
-attempt the homework you will get full credit... if you show up empty handed you will receive a 0 for that week.
-  
+### We are working with lesson 2 videos.  
+Go ahead and continue work on your castle.
 
 
 ## Videos to watch:
