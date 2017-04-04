@@ -7,6 +7,11 @@
   
 
 <!-- Main Message --> 
+If you have not already completed the Castle project go ahead and do so. 
+
+Otherwise, we are making some fun object this week. Go ahead, use your creativity and make something amazing. Attention to detail is a must!
+
+
 ### We are working with lesson 2 videos.  
 Go ahead and continue work on your castle.
 
