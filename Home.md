@@ -39,7 +39,8 @@ If you are REALLY zealous... go ahead and do the castle texture on the lesson 2 
 <br>
 
 **Course Materials:**   
-[http://gryllus.net/Blender/3D.html](http://gryllus.net/Blender/3D.html) (Blender Cheatsheet is on this page)
+[Lessons list](http://gryllus.net/Blender/3D.html)   
+[Blender cheatsheet](http://gryllus.net/Blender/Syllabus/Blender%20Hotkeys%20Cheatsheet.pdf)
 
 
 
