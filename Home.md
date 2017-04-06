@@ -38,10 +38,11 @@ If you are REALLY zealous... go ahead and do the castle texture on the lesson 2 
 <br>
 <br>
 
-**Course Materials:**   
+### Course Materials: 
 [Lessons list](http://gryllus.net/Blender/3D.html)   
 [Blender cheatsheet](http://gryllus.net/Blender/Syllabus/Blender%20Hotkeys%20Cheatsheet.pdf)
-
+<br>
+<br>
 
 
 <!-- Future Blender Guide: -->
