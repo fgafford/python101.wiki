@@ -7,20 +7,16 @@
   
 
 <!-- Main Message --> 
-If you have not already completed the Castle project go ahead and do so. 
+We only have a few class sessions left so lets go ahead and do much as we are able. 
 
-Otherwise, we are making some fun object this week. Go ahead, use your creativity and make something amazing. Attention to detail is a must!
-
-
-### We are working with lesson 2 videos.  
-Go ahead and continue work on your castle.
-
+**Only do the videos for Lessons 3 and Lessons 4.** We will do a project for lesson 5.
 
 ## Videos to watch:
-**Go ahead and watch the following [video tutorials](http://gryllus.net/Blender/Lessons/Lesson02.html):**   
-All lesson 2 videos  
-02-01 through 02-13  
-(Some of this may be review... get the gist and go into making the castle - below)
+[Lesson 3](http://gryllus.net/Blender/Lessons/Lesson03.html)  
+[Lesson 4](http://gryllus.net/Blender/Lessons/Lesson04.html)  
+[Lesson 5](http://gryllus.net/Blender/Lessons/Lesson05.html)  
+
+
 
 **Blender cheatsheet can be found at link at bottom of this page**
 <br>
