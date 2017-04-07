@@ -8,8 +8,7 @@
 
 <!-- Main Message --> 
 We only have a few class sessions left so lets go ahead and do much as we are able. 
-
-**Only do the videos for Lessons 3 and Lessons 4.** We will do a project for lesson 5.
+We have 2 weeks to get done these 3 lessons. Lets press on for it so we can do cool things.
 
 ## Videos to watch:
 [Lesson 3](http://gryllus.net/Blender/Lessons/Lesson03.html)  
@@ -22,8 +21,9 @@ We only have a few class sessions left so lets go ahead and do much as we are ab
 <br>
 <br>
 ## Homework:        
-( To be announced )  
+[Lets make some materials!](http://gryllus.net/Blender/PDFTutorials/05AMyMaterials_iTunesU/MyMaterials.pdf)  
 
+<br>
 <br>
 
 ## Extra Credit:
