@@ -11,7 +11,7 @@ We only have a few class sessions left so lets go ahead and do much as we are ab
 We have 2 weeks to get done these 3 lessons. Lets press on for it so we can do cool things.
 
 ## Videos to watch:
-Watch all the videos from these lessons.
+Watch all the videos from these lessons:  
 [Lesson 3](http://gryllus.net/Blender/Lessons/Lesson03.html)  
 [Lesson 4](http://gryllus.net/Blender/Lessons/Lesson04.html)  
 [Lesson 5](http://gryllus.net/Blender/Lessons/Lesson05.html)  
