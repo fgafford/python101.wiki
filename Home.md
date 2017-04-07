@@ -21,10 +21,8 @@ We only have a few class sessions left so lets go ahead and do much as we are ab
 **Blender cheatsheet can be found at link at bottom of this page**
 <br>
 <br>
-## Homework:      
-Lets [build a castle!](http://gryllus.net/Blender/PDFTutorials/02ACastleModeling_iTunesU/CastleModeling.pdf)  
-<img src="http://gryllus.net/Blender/PDFTutorials/02ACastleModeling_iTunesU/CastleModelingPDFicon.png"></img>  
-This is a lot of work for the castle... Do your best. It should be a really fun project.
+## Homework:        
+( To be announced )  
 
 <br>
 
