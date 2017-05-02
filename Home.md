@@ -4,19 +4,18 @@
   
 **Note**: All students should have assignments listed below complete by date listed above
 -->
-  
+## No class May 5th, we will meet again on May 12th. 
 
 <!-- Main Message --> 
-We only have a few class sessions left so lets go ahead and do much as we are able. 
-We have 2 weeks to get done these 3 lessons. Lets press on for it so we can do cool things.
+**Enough of the boring stuff**  
+Lets get some things moving with our last few classes. Go ahead and watch the videos below and
+we will look into making some animations before the school year is over.
 
 ## Videos to watch:
 Watch all the videos from these lessons:  
-[Lesson 3](http://gryllus.net/Blender/Lessons/Lesson03.html)  
-[Lesson 4](http://gryllus.net/Blender/Lessons/Lesson04.html)  
-[Lesson 5](http://gryllus.net/Blender/Lessons/Lesson05.html)  
-
-
+[Lesson 7](http://gryllus.net/Blender/Lessons/Lesson07.html)   
+  
+**NOTE:** The website may not be accessible, hopefully it comes back up before our next class.
 
 <br>
 <br>
