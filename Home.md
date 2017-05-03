@@ -21,10 +21,7 @@ Watch all the videos from these lessons:
 <br>
 
 ## Homework:        
-[Lets make some materials!](http://gryllus.net/Blender/PDFTutorials/05AMyMaterials_iTunesU/MyMaterials.pdf)  
 
-<br>
-<br>
 
 ### Course Materials: 
 [Lessons list](http://gryllus.net/Blender/3D.html)   
