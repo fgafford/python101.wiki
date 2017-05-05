@@ -4,28 +4,34 @@
   
 **Note**: All students should have assignments listed below complete by date listed above
 -->
-## No class May 5th, we will meet again on May 12th. 
+## We will have class on May 5th, but will not on May 12th. Sorry for the confusion.
 
 <!-- Main Message --> 
-**Enough of the boring stuff**  
-Lets get some things moving with our last few classes. Go ahead and watch the videos below and
-we will look into making some animations before the school year is over.
+**Bad news:**  
+They have taken down the video tutorials we were learning from.  
+Looks like we were the last class to ever use those videos to learn about Blender!
+<br>
+<br>
+I have something fun that we can do with the rest of our class time that I think you will like. I will show you in class today.
 
+
+<!--
 ## Videos to watch:
 Watch all the videos from these lessons:  
 [Lesson 7](http://gryllus.net/Blender/Lessons/Lesson07.html)   
   
 **NOTE:** The website may not be accessible, hopefully it comes back up before our next class.
-
+-->
 <br>
 <br>
 
 <!-- ## Homework: -->       
 
-
+<!--
 ### Course Materials: 
 [Lessons list](http://gryllus.net/Blender/3D.html)   
 [Blender cheatsheet](http://gryllus.net/Blender/Syllabus/Blender%20Hotkeys%20Cheatsheet.pdf)
+-->
 <br>
 <br>
 
